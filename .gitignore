@@ -17,3 +17,7 @@ logs/
 
 # Jupyter
 .ipynb_checkpoints
+
+# Cachés de herramientas
+.pytest_cache/
+.ruff_cache/

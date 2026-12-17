@@ -1,0 +1,21 @@
+# Entorno: env_future_sales_api (Python 3.11)
+# conda create -n env_future_sales_api -c conda-forge python=3.11 pip
+# pip install -r requirements.txt
+
+# --- API ---
+fastapi==0.168.2
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+
+# --- Pipeline del modelo (mismas versiones que env_future_sales) ---
+scikit-learn==1.9.1
+lightgbm==4.7.0
+pandas==3.1.1
+numpy==2.4.6
+scipy==1.17.1
+joblib==1.6.0
+
+# --- Desarrollo ---
+pytest==9.2.0
+httpx==0.29.0
+ruff==0.17.8

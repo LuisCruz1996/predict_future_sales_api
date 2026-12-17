@@ -1,0 +1,23 @@
+[project]
+name = "predict_future_sales_api"
+version = "1.0.0"
+description = "API de predicción de ventas mensuales (Predict Future Sales)"
+authors = [{ name = "Luis Manuel Cruz" }]
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = "~=3.11.0"
+
+[tool.ruff]
+line-length = 79
+target-version = "py311"
+src = ["app", "predict_future_sales", "tests"]
+
+[tool.ruff.lint]
+extend-select = ["E", "W", "I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "predict_future_sales"]
+force-sort-within-sections = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
