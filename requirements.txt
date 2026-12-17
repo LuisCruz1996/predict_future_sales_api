@@ -8,12 +8,14 @@ uvicorn[standard]==0.58.0
 pydantic==2.14.4
 
 # --- Pipeline del modelo (mismas versiones que env_future_sales) ---
+# pyarrow: el .pkl guarda columnas de texto de pandas respaldadas por pyarrow
 scikit-learn==1.9.1
 lightgbm==4.7.0
 pandas==3.1.1
 numpy==2.4.6
 scipy==1.17.1
 joblib==1.6.0
+pyarrow==26.0.1
 
 # --- Desarrollo ---
 pytest==9.2.0

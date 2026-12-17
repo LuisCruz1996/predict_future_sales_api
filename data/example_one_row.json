@@ -1,0 +1,23 @@
+{
+  "pair_lag_1": 6.0,
+  "pair_lag_2": 2.0,
+  "pair_lag_3": 5.0,
+  "pair_lag_6": 1.0,
+  "pair_lag_12": 2.0,
+  "item_lag_1": 0.136364,
+  "item_lag_2": 0.046512,
+  "item_lag_3": 0.119048,
+  "shop_lag_1": 0.29928,
+  "shop_lag_12": 0.362543,
+  "cat_lag_1": 0.415563,
+  "cat_lag_12": 0.608054,
+  "shopcat_lag_1": 0.9035,
+  "shopcat_lag_12": 1.124251,
+  "item_price_mean": 209.256409,
+  "months_since_last_sale": 1.0,
+  "item_age": 30,
+  "shop_age": 30,
+  "month": 11,
+  "shop_id": 55,
+  "item_category_id": 31
+}
