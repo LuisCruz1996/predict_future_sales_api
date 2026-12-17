@@ -23,3 +23,6 @@ force-sort-within-sections = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
+# Starlette sugiere httpx2 para TestClient; httpx sigue funcionando
+filterwarnings = ["ignore:Using `httpx` with `starlette.testclient`"]
