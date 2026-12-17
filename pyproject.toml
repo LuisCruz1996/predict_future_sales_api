@@ -11,6 +11,8 @@ requires-python = "~=3.11.0"
 line-length = 79
 target-version = "py311"
 src = ["app", "predict_future_sales", "tests"]
+# Copia exacta del repositorio de investigación (líneas de 99 caracteres)
+extend-exclude = ["predict_future_sales/transformers.py"]
 
 [tool.ruff.lint]
 extend-select = ["E", "W", "I", "UP", "B"]
