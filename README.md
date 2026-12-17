@@ -304,6 +304,17 @@ predict_future_sales/
 tests/           # Pruebas con pytest
 ```
 
+## Evidencia
+
+La evidencia completa del Proyecto 3 (dashboard, predicción de uno y varios
+pares y manejo del API apagado) está en la sección
+[Evidencia de funcionamiento](https://github.com/LuisCruz1996/predict_future_sales_webapp#evidencia-de-funcionamiento) de la web app.
+
+![Swagger: respuesta 200 de /predict_one_row](docs/05_swagger.png)
+
+Desde la documentación interactiva (`/docs`), `/predict_one_row` responde
+200 con el UUID, la predicción y la fecha.
+
 ## Licencia
 
 MIT. Ver [LICENSE](LICENSE).
